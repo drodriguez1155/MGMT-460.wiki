@@ -8,3 +8,4 @@ ID | Priority | Requirement | Comment
 4 | Users should be table to update their progress on what weight they can lift for each workout they input into the application | High | This will track their progressive overload in the gym
 5 | Users should be able to monitor their progress by day/week/month on a table | Medium | None
 6 | Users should be able to delete any workouts they don't do anymore  | Low | None
+7 | Users should be able to look at other users progress as well, adding a competitiveness in the app with friends | Low | None
